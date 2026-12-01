@@ -9,7 +9,7 @@ app.secret_key = 'super_secret_key_for_demo_exam'
 # False = Vulnerable baseline mode (Robot Framework tests -> FAIL)
 # True  = Hardened mode after remediation (Robot Framework tests -> PASS)
 # =====================================================================
-SECURITY_MODE = False  # Change to True to enable hardened mode
+SECURITY_MODE = True  # Change to True to enable hardened mode
 
 
 @app.after_request
