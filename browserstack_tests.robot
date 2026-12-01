@@ -6,7 +6,7 @@ Suite Teardown    Close All Browsers
 
 *** Variables ***
 ${BS_USER}        oleksandrbabii_OanjIG
-${BS_KEY}         aapbetzfzuahKVtV3ZR8ы
+${BS_KEY}         aapbetzfzuahKVtV3ZR8
 ${BASE_URL}       http://bs-local.com:5000
 ${USERNAME}       farmer
 ${PASSWORD}       secret123
