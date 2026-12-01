@@ -1,0 +1,23 @@
+# Python & virtual environment
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets & environment variables
+.env
+
+# BrowserStack binary & logs
+BrowserStackLocal.exe
+BrowserStackLocal*
+local.log
+
+# Robot Framework outputs
+output.xml
+log.html
+report.html
+selenium-screenshot-*.png
+
+# IDE & OS
+.vscode/
+.DS_Store
